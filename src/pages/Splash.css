@@ -1,0 +1,133 @@
+.splash {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0a0a1a;
+  position: relative;
+  overflow: hidden;
+}
+
+.splash-bg {
+  position: absolute;
+  inset: 0;
+}
+
+.splash-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.4;
+  animation: float 6s ease-in-out infinite;
+}
+
+.orb-1 {
+  width: 300px; height: 300px;
+  background: #6C5CE7;
+  top: -50px; left: -50px;
+}
+
+.orb-2 {
+  width: 250px; height: 250px;
+  background: #00cec9;
+  bottom: -30px; right: -30px;
+  animation-delay: -2s;
+}
+
+.orb-3 {
+  width: 200px; height: 200px;
+  background: #fd79a8;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  animation-delay: -4s;
+}
+
+.splash-content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  color: white;
+}
+
+.splash-logo {
+  margin: 0 auto 24px;
+  perspective: 1000px;
+}
+
+.logo-icon {
+  width: 100px;
+  height: 100px;
+  background: linear-gradient(135deg, #6C5CE7, #a29bfe);
+  border-radius: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  box-shadow: 0 10px 40px rgba(108, 92, 231, 0.5);
+}
+
+.logo-icon span {
+  font-size: 36px;
+  font-weight: 900;
+  color: white;
+  line-height: 1;
+}
+
+.logo-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 6px;
+}
+
+.logo-lines div {
+  height: 3px;
+  border-radius: 2px;
+  background: rgba(255,255,255,0.5);
+}
+
+.logo-lines div:nth-child(1) { width: 40px; }
+.logo-lines div:nth-child(2) { width: 30px; }
+.logo-lines div:nth-child(3) { width: 20px; }
+
+.splash h1 {
+  font-size: 2.5rem;
+  font-weight: 900;
+  letter-spacing: -1px;
+}
+
+.splash h1 span {
+  background: linear-gradient(135deg, #a29bfe, #81ecec);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.splash-tagline {
+  font-size: 1rem;
+  color: rgba(255,255,255,0.6);
+  margin-top: 8px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.splash-progress {
+  margin-top: 40px;
+}
+
+.progress-bar {
+  width: 200px;
+  height: 4px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 2px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #6C5CE7, #81ecec);
+  border-radius: 2px;
+  transition: width 0.1s linear;
+}
